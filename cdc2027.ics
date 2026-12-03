@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BBSA//CDC 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cdc-2027-02-12@bbsacdc.com
+DTSTAMP:20261203T012400Z
+DTSTART:20270212T180000Z
+DTEND:20270212T233000Z
+SUMMARY:5th Annual Career Development Conference
+LOCATION:Student Center Ballroom\, The University of Alabama\, Tuscaloosa\,
+  AL
+DESCRIPTION:Presented by the Black Business Student Association (BBSA) and 
+ the Prewitt Alumni Society. All majors welcome. Learn more and register at
+  https://bbsacdc.com. Saving the date does not constitute registration.
+URL:https://bbsacdc.com
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Career Development Conference reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Career Development Conference reminder
+END:VALARM
+END:VEVENT
+END:VCALENDAR
